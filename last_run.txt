@@ -1,9 +1,9 @@
-time_beijing=2026-12-14 18:36:01
-time_utc=2026-12-14 10:36:01
+time_beijing=2026-12-15 16:10:33
+time_utc=2026-12-15 08:10:33
 status=OK
-count=17
+count=15
 masked=0
-elapsed=1.0s
+elapsed=1.4s
 source=https://proxy-socks5.com/proxy_list
-runner=GitHub Actions 1000009494
+runner=GitHub Actions 1000009522
 reason=
