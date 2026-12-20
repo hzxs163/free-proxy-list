@@ -1,9 +1,9 @@
-time_beijing=2026-12-20 09:46:01
-time_utc=2026-12-20 01:46:01
-status=FAILED
-count=0
+time_beijing=2026-12-20 23:55:39
+time_utc=2026-12-20 15:55:39
+status=OK
+count=15
 masked=0
-elapsed=60.8s
+elapsed=1.4s
 source=https://proxy-socks5.com/proxy_list
-runner=GitHub Actions 1000009822
-reason=登录页被拦截(HTTP 521)：proxy-socks5.com | 521: Web server is down Web server is down Error code 521 Visit cloudflare.com for more information. 2026-12-20 01:45:01 UTC You Browser Work; 登录页被拦截(HTTP 521)：proxy-socks5.com | 521: Web server is down Web server is down Error code 521 Visit cloudflare.com for mo
+runner=GitHub Actions 1000009864
+reason=
