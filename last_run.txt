@@ -1,9 +1,9 @@
-time_beijing=2027-01-02 02:41:04
-time_utc=2027-01-01 18:41:04
+time_beijing=2027-01-02 11:14:09
+time_utc=2027-01-02 03:14:09
 status=FAILED
 count=0
 masked=0
-elapsed=1.0s
+elapsed=0.8s
 source=https://proxy-socks5.com/proxy_list
-runner=GitHub Actions 1000010711
+runner=GitHub Actions 1000010795
 reason=有 30 条 IP 被脱敏（可能未真正登录）
